@@ -85,6 +85,7 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
+<img width="1600" height="888" alt="WhatsApp Image 2026-12-02 at 8 57 59 AM" src="https://github.com/user-attachments/assets/f53dc4b3-4e70-4c72-9e74-553bedf34146" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
